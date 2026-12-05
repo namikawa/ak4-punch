@@ -1,5 +1,12 @@
 # 変更履歴
 
+## [未リリース]
+
+### 変更
+
+- sukesan v1.3.0 で動作確認した（README の必要要件を更新）。v1.1.0〜v1.3.0 の変更は日程調整の機能と API の
+  追加で、イベント一覧の API に影響しないため、設定の変更は不要。
+
 ## [1.0.6] - 2026-11-23
 
 ### 修正
@@ -330,6 +337,7 @@
 - macOS（launchd 常駐 / pmset 自動起床）、Ruby 3.2+
 - 同一マシンで稼働するカレンダーAPI sukesan
 
+[未リリース]: https://github.com/namikawa/ak4-punch/compare/v1.0.6...HEAD
 [1.0.6]: https://github.com/namikawa/ak4-punch/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/namikawa/ak4-punch/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/namikawa/ak4-punch/compare/v1.0.3...v1.0.4
