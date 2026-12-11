@@ -22,8 +22,8 @@ module Ak4Punch
   #   pmset schedule cancelall（および cancel）は、このプロセスの予約だけでなく
   #   マシン全体の一回限り起床予約を消してしまう。しかも owner を付けずに登録された予約は
   #   どれも by 'pmset' と表示されて登録元を区別できないため、他プロセスの予約だけ残すことができない。
-  #   同じ Mac に同居する capital-arena（仮想取引デーモン）も pmset 起床を使うため、
-  #   cancelall 方式だと互いの起床予約を消し合ってしまう。そこで本クラスは
+  #   同じ Mac で pmset の起床予約を使う他のデーモンと同居すると、
+  #   cancelall 方式では互いの起床予約を消し合ってしまう。そこで本クラスは
   #   「何も消さず、足りない予約だけ追加する（add-only）」方式にする。
   #     - 毎回 pmset -g sched を読み（sudo 不要）、必要な起床のうち未登録のものだけ
   #       sudo -n pmset schedule wake で追加する。
