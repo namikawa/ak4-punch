@@ -12,7 +12,7 @@ gem "thor", "~> 1.3"       # CLI サブコマンド
 group :development, :test do
   # plist の XML 検証に使う。Ruby 3.4 では bundled gem（＝Gemfile に無いと bundle exec 下で
   # require できない）ので、webmock → crack の推移依存に頼らず明示する。
-  gem "rexml", "~> 3.4"
+  gem "rexml", "~> 3.5"
   gem "rspec", "~> 3.13"
   gem "webmock", "~> 6.0"
 end
