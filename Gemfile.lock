@@ -3,12 +3,12 @@ GEM
   specs:
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     crack (1.0.1)
       bigdecimal
       rexml
     diff-lcs (1.6.2)
-    hashdiff (1.3.0)
+    hashdiff (2.0.1)
     holiday_jp (0.8.1)
     logger (1.7.0)
     public_suffix (7.1.0)
@@ -27,10 +27,11 @@ GEM
       rspec-support (~> 3.13.0)
     rspec-support (3.13.7)
     thor (1.5.0)
-    webmock (3.42.0)
+    webmock (6.0.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
-      hashdiff (>= 0.4.0, < 2.0.0)
+      crack (>= 0.4.6)
+      diff-lcs (>= 1.3, < 3)
+      hashdiff (>= 0.4.0, < 3)
 
 PLATFORMS
   arm64-darwin-24
@@ -42,15 +43,15 @@ DEPENDENCIES
   rexml (~> 3.4)
   rspec (~> 3.13)
   thor (~> 1.3)
-  webmock (~> 3.42)
+  webmock (~> 6.0)
 
 CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
-  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
+  bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   bundler (4.0.23) sha256=407ba8a1d928f412847f819aa5f8b6aef7c59fb51feb517112af8a165487287b
   crack (1.0.1) sha256=ff4a10390cd31d66440b7524eb1841874db86201d5b70032028553130b6d4c7e
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
-  hashdiff (1.3.0) sha256=0b6724b8f3fef3961acc09489b175698ce0b7fd22c9cc5aa559d280cc6b65649
+  hashdiff (2.0.1) sha256=3c87c4ab7991b7481de66616081821f4785246c49bc3e40e7aed014e041cf55d
   holiday_jp (0.8.1) sha256=2c603de648d174270bffc69355d6dac9a238b5c173236d03a028af07f6390444
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
@@ -61,7 +62,7 @@ CHECKSUMS
   rspec-mocks (3.13.8) sha256=086ad3d3d17533f4237643de0b5c42f04b66348c28bf6b9c2d3f4a3b01af1d47
   rspec-support (3.13.7) sha256=0640e5570872aafefd79867901deeeeb40b0c9875a36b983d85f54fb7381c47c
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
-  webmock (3.42.0) sha256=5479f4613b184727767b0b35e4d490b09de85caa4e04d7e5f7256917514877e2
+  webmock (6.0.0) sha256=ddf2efcd5d643d3a99917a1ba22f808a49eb9fdf82599ddaedd5ad4940607e72
 
 RUBY VERSION
   ruby 3.4.13
